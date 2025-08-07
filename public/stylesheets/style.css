@@ -1,0 +1,57 @@
+/* Import fonts */
+@import url("//fonts.googleapis.com/css?family=Lobster|Cabin:400,700");
+
+/* Headings and legends use Lobster font */
+h1, h2, h3, h4, h5, h6,
+legend,
+.navbar-light .navbar-brand {
+  font-family: 'Lobster', cursive;
+}
+
+/* Navbar styles */
+.navbar {
+  background-color: #ad1d28; /* Or change to blanchedalmond if preferred */
+  border-color: #911821;
+}
+
+/* Heading small text styling */
+h1 small,
+h4 small {
+  color: #aaa;
+}
+
+h4 small {
+  font-size: 60%;
+  line-height: 200%;
+}
+
+/* Address and badge styling */
+.address {
+  margin-bottom: 0.5rem;
+}
+
+.facilities span.badge {
+  margin-right: 2px;
+}
+
+/* Paragraph styling */
+p {
+  margin-bottom: 0.65rem;
+}
+
+/* Link styling */
+a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+}
+
+a:hover {
+  color: #fff;
+}
+
+/* Body styling */
+body {
+  font-family: "Cabin", Arial, sans-serif;
+  color: #fff;
+  background-color:black;
+}
